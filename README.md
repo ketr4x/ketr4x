@@ -1,4 +1,8 @@
 ## Hi there 👋
+I try to do cool stuff in my free time 😄
+
+![Hackatime](https://github-readme-stats.hackclub.dev/api/wakatime?username=2061&api_domain=hackatime.hackclub.com&&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&theme=shadow_blue)
+
 
 <!--
 **ketr4x/ketr4x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
