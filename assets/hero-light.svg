@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="116" viewBox="0 0 840 116" role="img" aria-label="Bartosz Kosno (@ketr4x)">
+  <title>Bartosz Kosno (@ketr4x)</title>
+  <style>
+    .serif { font-family: 'Georgia', 'Liberation Serif', 'Noto Serif', 'DejaVu Serif', 'Times New Roman', serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', 'JetBrains Mono', 'Liberation Mono', 'DejaVu Sans Mono', 'Menlo', 'Consolas', monospace; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="839" height="115" rx="10" fill="#F7F5F0" stroke="#E2DDD3" stroke-width="1"/>
+
+  <text x="34" y="56">
+    <tspan class="serif" font-size="34" font-weight="400" letter-spacing="-0.5" fill="#161513">Bartosz Kosno</tspan>
+    <tspan dx="12" class="mono" font-size="14.5" fill="#6C675E">@ketr4x</tspan>
+  </text>
+
+  <circle cx="38" cy="82" r="3.4" fill="#B8431B"/>
+  <text x="50" y="87" class="mono" font-size="13.5" fill="#4E4A43">ketrax.ovh</text>
+
+  <rect x="758" y="34" width="48" height="48" rx="9" fill="#121110"/>
+  <text x="779" y="67" text-anchor="middle" class="serif" font-size="27" font-weight="400" fill="#F2EDE4">k</text>
+  <circle cx="792" cy="64" r="3" fill="#E5A93C"/>
+</svg>
