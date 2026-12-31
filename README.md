@@ -10,6 +10,7 @@ I'm a student from Poland. I try to do cool stuff in my free time 😄
 
 ### Stuff I've made
 
+- **[GHOSTED](https://ghosted.ketrax.ovh)**: browser word game for 2–8 players where you add letters, bluff, or challenge without finishing a word
 - **[Deeper](https://github.com/ketr4x/deeper)**: shared pixel canvas where you can zoom into any pixel and draw inside it, up to 1,000 layers deep
 - **[How JPEG works](https://jpeg.ketrax.ovh)**: interactive breakdown of baseline JPEG compression, block by block
 - **[Braess's paradox](https://braess.ketrax.ovh)**: add a shortcut and watch everyone's commute get worse
