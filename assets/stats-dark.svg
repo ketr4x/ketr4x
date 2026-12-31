@@ -15,18 +15,18 @@
   <rect x="0.5" y="0.5" width="839" height="169" rx="10" fill="#121110" stroke="#2B2825" stroke-width="1"/>
 
   <text x="34" y="48">
-    <tspan class="serif" font-size="28" font-weight="400" letter-spacing="-0.4" fill="#F2EDE4">266h 29m</tspan>
+    <tspan class="serif" font-size="28" font-weight="400" letter-spacing="-0.4" fill="#F2EDE4">266h 56m</tspan>
     <tspan dx="10" class="sans" font-size="14.5" fill="#968E81">on Hackatime</tspan>
   </text>
   <text x="806" y="48" text-anchor="end" class="mono" font-size="12.5" fill="#968E81">top 6 · all time</text>
 
   <rect x="34" y="68" width="772" height="10" rx="5" fill="#22201D"/>
   <g clip-path="url(#bar-clip-dark)">
-    <rect x="34.00" y="68.0" width="494.00" height="10.0" fill="#E5A93C"/>
-    <rect x="530.00" y="68.0" width="210.29" height="10.0" fill="#4FB3AD"/>
-    <rect x="742.29" y="68.0" width="26.60" height="10.0" fill="#7CA0D1"/>
-    <rect x="770.89" y="68.0" width="10.42" height="10.0" fill="#D97B55"/>
-    <rect x="783.31" y="68.0" width="10.35" height="10.0" fill="#8CB374"/>
+    <rect x="34.00" y="68.0" width="493.92" height="10.0" fill="#E5A93C"/>
+    <rect x="529.92" y="68.0" width="210.25" height="10.0" fill="#4FB3AD"/>
+    <rect x="742.18" y="68.0" width="26.60" height="10.0" fill="#7CA0D1"/>
+    <rect x="770.77" y="68.0" width="10.48" height="10.0" fill="#D97B55"/>
+    <rect x="783.25" y="68.0" width="10.41" height="10.0" fill="#8CB374"/>
     <rect x="795.66" y="68.0" width="10.34" height="10.0" fill="#B58DB8"/>
   </g>
 
@@ -40,11 +40,11 @@
   <text x="598" y="113" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">GDScript</text>
   <text x="806" y="113" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">7h 51m</text>
   <circle cx="38.5" cy="139" r="4.2" fill="#D97B55"/>
-  <text x="52" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">TypeScript</text>
-  <text x="260" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 04m</text>
+  <text x="52" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">Shell</text>
+  <text x="260" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 05m</text>
   <circle cx="311.5" cy="139" r="4.2" fill="#8CB374"/>
-  <text x="325" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">Shell</text>
-  <text x="533" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 03m</text>
+  <text x="325" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">TypeScript</text>
+  <text x="533" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 04m</text>
   <circle cx="584.5" cy="139" r="4.2" fill="#B58DB8"/>
   <text x="598" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">HTML</text>
   <text x="806" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 03m</text>
