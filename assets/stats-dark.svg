@@ -22,12 +22,12 @@
 
   <rect x="34" y="68" width="772" height="10" rx="5" fill="#22201D"/>
   <g clip-path="url(#bar-clip-dark)">
-    <rect x="34.00" y="68.0" width="493.92" height="10.0" fill="#E5A93C"/>
-    <rect x="529.92" y="68.0" width="210.25" height="10.0" fill="#4FB3AD"/>
-    <rect x="742.18" y="68.0" width="26.60" height="10.0" fill="#7CA0D1"/>
-    <rect x="770.77" y="68.0" width="10.48" height="10.0" fill="#D97B55"/>
-    <rect x="783.25" y="68.0" width="10.41" height="10.0" fill="#8CB374"/>
-    <rect x="795.66" y="68.0" width="10.34" height="10.0" fill="#B58DB8"/>
+    <rect x="34.00" y="68.0" width="494.87" height="10.0" fill="#E5A93C"/>
+    <rect x="530.87" y="68.0" width="210.66" height="10.0" fill="#4FB3AD"/>
+    <rect x="743.53" y="68.0" width="26.65" height="10.0" fill="#7CA0D1"/>
+    <rect x="772.18" y="68.0" width="10.36" height="10.0" fill="#D97B55"/>
+    <rect x="784.53" y="68.0" width="10.28" height="10.0" fill="#8CB374"/>
+    <rect x="796.81" y="68.0" width="9.19" height="10.0" fill="#B58DB8"/>
   </g>
 
   <circle cx="38.5" cy="108" r="4.2" fill="#E5A93C"/>
@@ -40,12 +40,12 @@
   <text x="598" y="113" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">GDScript</text>
   <text x="806" y="113" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">7h 51m</text>
   <circle cx="38.5" cy="139" r="4.2" fill="#D97B55"/>
-  <text x="52" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">Shell</text>
-  <text x="260" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 05m</text>
+  <text x="52" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">HTML</text>
+  <text x="260" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 03m</text>
   <circle cx="311.5" cy="139" r="4.2" fill="#8CB374"/>
-  <text x="325" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">TypeScript</text>
-  <text x="533" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 04m</text>
+  <text x="325" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">Dotenv</text>
+  <text x="533" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 01m</text>
   <circle cx="584.5" cy="139" r="4.2" fill="#B58DB8"/>
-  <text x="598" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">HTML</text>
-  <text x="806" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">3h 03m</text>
+  <text x="598" y="144" class="sans" font-size="14.5" font-weight="500" fill="#F2EDE4">TypeScript</text>
+  <text x="806" y="144" text-anchor="end" class="mono" font-size="13.5" fill="#BCB4A7">2h 42m</text>
 </svg>
